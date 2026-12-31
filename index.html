@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIWES Technical Report Defence — Balogun Tomiwa Mathias</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Persistent top bar: brand, progress track, counter, and controls -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 3 7.5 12 12l9-4.5L12 3Z"/><path d="M6 10.5v5L12 19l6-3.5v-5"/></svg></span>
+      <span class="brand-text">FULokoja · SIWES Defence</span>
+    </div>
+    <div class="top-controls">
+      <span class="counter" id="slideCounter" aria-live="polite">01 / 12</span>
+      <button type="button" class="icon-btn" id="btnOverview" title="Slide Overview (G)" aria-label="Open slide overview"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span class="btn-label">Grid</span></button>
+      <button type="button" class="icon-btn" id="btnNotes" title="Speaker Notes (N)" aria-label="Toggle speaker notes" aria-expanded="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span class="btn-label">Notes</span></button>
+      <button type="button" class="icon-btn" id="btnTheme" title="Toggle Theme (T)" aria-label="Toggle light or dark theme"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2"/></svg><span class="btn-label" id="themeLabel">Dark</span></button>
+    </div>
+    <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+  </header>
+
+  <!-- Main 12-slide presentation deck -->
+  <main class="deck" id="deck" aria-live="polite">
+
+    <!-- Slide 1: Title Slide -->
+    <section class="slide active" data-title="Title Slide">
+      <div class="hero-card">
+        <p class="eyebrow">Federal University Lokoja · Faculty of Computing</p>
+        <p class="eyebrow-sub">Department of Computer Science</p>
+        <h1 class="hero-title">SIWES Technical Report<br><span>Defence Presentation</span></h1>
+        <p class="hero-lead">Six months of hands-on industrial training in IT Support, Network Security, Data Administration, Business Intelligence, and Responsive Web Development.</p>
+        <div class="meta-grid">
+          <div class="meta-item"><span class="meta-k">Student &amp; Matric No</span><strong>Balogun Tomiwa Mathias · SCI23CSC040</strong></div>
+          <div class="meta-item"><span class="meta-k">Host Organization</span><strong>Sam Precise Technology and Training Institute, Lokoja</strong></div>
+          <div class="meta-item"><span class="meta-k">Training Duration</span><strong>May – October 2026 (6 Months)</strong></div>
+          <div class="meta-item"><span class="meta-k">Placement Unit</span><strong>IT Support &amp; Data Administration</strong></div>
+        </div>
+        <div class="hero-actions">
+          <button type="button" class="btn-primary" id="btnStart">Start Presentation</button>
+          <span class="hint">Keys: ← → Navigate · G Grid · N Notes · T Theme</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2: Organization Profile -->
+    <section class="slide" data-title="Organization Profile">
+      <p class="eyebrow">02 · Host Organization</p>
+      <h2 class="slide-title">Sam Precise Technology &amp; Training Institute</h2>
+      <p class="slide-sub">Adankolo New Layout by First Transformer before Government Day Secondary School, Lokoja, Kogi State.</p>
+      <div class="grid-2">
+        <div class="card card-accent">
+          <h3>Overview &amp; Placement</h3>
+          <p>A multidisciplinary ICT solutions and capacity-building institute serving public and private clients across Kogi State.</p>
+          <div class="kv-list">
+            <div class="kv"><span>Unit</span><strong>IT Support &amp; Data Administration</strong></div>
+            <div class="kv"><span>Supervision</span><strong>Senior Industry-Based Supervisor</strong></div>
+            <div class="kv"><span>Period</span><strong>May – October 2026</strong></div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Core Clientele Served</h3>
+          <p class="muted">Delivered hardware diagnostics, secure networking, data reporting, and training to diverse sectors:</p>
+          <div class="tag-row">
+            <span class="tag">Commercial Banks</span><span class="tag">Law Firms</span><span class="tag">Pharmacies</span><span class="tag">Schools</span><span class="tag">Retail Businesses</span>
+          </div>
+        </div>
+      </div>
+      <div class="grid-3 mt-1">
+        <div class="card"><span class="badge">Pillar 01</span><h3>Systems Support</h3><p>Workstation assembly, I/O diagnostics, BIOS/UEFI provisioning, clean Windows deployment, and preventive maintenance.</p></div>
+        <div class="card"><span class="badge">Pillar 02</span><h3>Networking &amp; Security</h3><p>TCP/IP addressing, core protocol troubleshooting, Zero Trust access controls, firewalls, DDoS mitigation, and IPS.</p></div>
+        <div class="card"><span class="badge">Pillar 03</span><h3>Training &amp; Analytics</h3><p>Excel formulas and Pivot Tables, Power Query ETL workflows, Power BI star-schema dashboards, and digital skills coaching.</p></div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Hardware & Systems Admin -->
+    <section class="slide" data-title="Hardware & Systems Admin">
+      <p class="eyebrow">03 · Hardware &amp; Systems Administration</p>
+      <h2 class="slide-title">I/O Ports &amp; Windows Clean Install</h2>
+      <p class="slide-sub">Select a port to inspect specifications, then step through the standardized OS provisioning workflow.</p>
+      <div class="card">
+        <h3>Interactive Port Selector</h3>
+        <div class="pill-row" id="portPills" role="tablist" aria-label="Hardware ports"></div>
+        <div class="detail-box" id="portDetail"></div>
+      </div>
+      <div class="card mt-1">
+        <h3>5-Step Windows Clean Install Workflow</h3>
+        <div class="stepper" id="winStepper" role="tablist" aria-label="Windows installation steps"></div>
+        <div class="detail-box" id="winDetail"></div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Network Infrastructure & Zero Trust -->
+    <section class="slide" data-title="Networking & Zero Trust">
+      <p class="eyebrow">04 · Network Infrastructure &amp; Security</p>
+      <h2 class="slide-title">Core Protocols &amp; Zero Trust Defence</h2>
+      <p class="slide-sub">“Never trust, always verify” — combining core TCP/IP fundamentals with layered perimeter controls.</p>
+      <div class="card">
+        <h3>Interactive Protocol Inspector</h3>
+        <div class="pill-row" id="protoPills" role="tablist" aria-label="Network protocols"></div>
+        <div class="detail-box" id="protoDetail"></div>
+      </div>
+      <div class="grid-4 mt-1">
+        <div class="card"><span class="badge">01</span><h3>People</h3><p>MFA, strong identity hygiene, and least-privilege access for staff and clients.</p></div>
+        <div class="card"><span class="badge">02</span><h3>Workload</h3><p>Verified apps, hardened OS configs, patched services, and endpoint monitoring.</p></div>
+        <div class="card"><span class="badge">03</span><h3>Data</h3><p>Encryption in transit (TLS) and at rest, role-scoped folders, and backups.</p></div>
+        <div class="card"><span class="badge">04</span><h3>Network</h3><p>Micro-segmentation, encrypted traffic rules, and continuous packet inspection.</p></div>
+      </div>
+      <div class="defence-strip mt-1">
+        <div><strong>Firewall:</strong> Filters inbound/outbound traffic by port, protocol, and rule policy.</div>
+        <div><strong>DDoS Mitigation:</strong> Rate-limits and absorbs volumetric floods to keep services online.</div>
+        <div><strong>IPS:</strong> Detects malicious packet signatures inline and blocks threats automatically.</div>
+      </div>
+    </section>
+
+    <!-- Slide 5: Excel Data Administration -->
+    <section class="slide" data-title="Excel Data Administration">
+      <p class="eyebrow">05 · Excel Data Administration</p>
+      <h2 class="slide-title">Formulas, Exact Lookups &amp; Pivot Summaries</h2>
+      <p class="slide-sub">Live demonstrations mirroring daily client reporting and training-centre grading sheets.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>IF / IFS Grade Calculator</h3>
+          <div class="form-inline"><label for="scoreInput">Score (0–100)</label><input type="number" id="scoreInput" min="0" max="100" value="76"></div>
+          <div class="result-row">
+            <div class="kpi"><span class="meta-k">Grade</span><strong id="gradeOut">A</strong></div>
+            <div class="kpi"><span class="meta-k">Status</span><span class="status-pill pass" id="passOut">PASS</span></div>
+          </div>
+          <code class="formula" id="ifFormula"></code>
+        </div>
+        <div class="card">
+          <h3>VLOOKUP Exact-Match (FALSE)</h3>
+          <div class="form-inline">
+            <label for="lookupSelect">Student / Product ID</label>
+            <input type="text" id="lookupSelect" list="idList" value="SP-101" placeholder="e.g. SP-101">
+            <datalist id="idList"><option value="SP-101"><option value="SP-102"><option value="SP-103"><option value="SP-104"><option value="SP-105"><option value="SP-999"></datalist>
+          </div>
+          <div class="result-row" id="lookupOut"></div>
+          <code class="formula" id="vlFormula"></code>
+        </div>
+      </div>
+      <div class="card mt-1 pivot-bar">
+        <div>
+          <h3>Pivot Tables &amp; Pivot Charts <code class="shortcut">Alt + N + V</code></h3>
+          <p class="muted">Aggregates thousands of transaction or attendance rows by department, month, or client with interactive slicers and zero manual formulas.</p>
+        </div>
+        <div class="tag-row"><span class="tag">Rows &amp; Columns</span><span class="tag">Sum / Count / Avg</span><span class="tag">Linked Visual Charts</span></div>
+      </div>
+    </section>
+
+    <!-- Slide 6: Data Engineering & ETL (Power Query) -->
+    <section class="slide" data-title="Power Query & ETL">
+      <p class="eyebrow">06 · Data Engineering &amp; ETL</p>
+      <h2 class="slide-title">Power Query Pipeline &amp; Combine Modes</h2>
+      <p class="slide-sub">Repeatable, auditable data preparation replacing fragile manual copy-paste routines.</p>
+      <div class="etl-pipe">
+        <div class="card etl-step"><span class="badge">01</span><h3>Extract</h3><p>Ingest raw CSV, Excel workbooks, and folder batches into Power Query.</p></div>
+        <div class="card etl-step"><span class="badge">02</span><h3>Clean</h3><p>Remove nulls/duplicates, trim whitespace, fix data types, inspect M code.</p></div>
+        <div class="card etl-step"><span class="badge">03</span><h3>Transform</h3><p>Split columns, standardize dates, unpivot wide tables into tidy rows.</p></div>
+        <div class="card etl-step"><span class="badge">04</span><h3>Combine</h3><p>Append monthly files or merge lookup tables on a shared primary key.</p></div>
+      </div>
+      <div class="card mt-1">
+        <div class="flex-between">
+          <h3>Append vs. Merge Comparison</h3>
+          <div class="toggle-group" role="tablist" aria-label="ETL combine mode">
+            <button type="button" class="pill active" data-etl="append">Append (Stack Rows)</button>
+            <button type="button" class="pill" data-etl="merge">Merge (Join Key)</button>
+          </div>
+        </div>
+        <p class="muted mt-sm" id="etlDesc"></p>
+        <div class="etl-diagram" id="etlDiagram"></div>
+      </div>
+    </section>
+
+    <!-- Slide 7: Business Intelligence (Power BI) -->
+    <section class="slide" data-title="Power BI & Star Schema">
+      <p class="eyebrow">07 · Business Intelligence</p>
+      <h2 class="slide-title">Power BI Desktop Views &amp; Reporting</h2>
+      <p class="slide-sub">Transforming cleaned datasets into interactive star-schema models and decision-ready visuals.</p>
+      <div class="card">
+        <div class="pill-row" id="pbiTabs" role="tablist" aria-label="Power BI desktop views">
+          <button type="button" class="pill active" data-pbi="report">Report View</button>
+          <button type="button" class="pill" data-pbi="table">Table View</button>
+          <button type="button" class="pill" data-pbi="model">Model View (Star Schema)</button>
+        </div>
+        <div class="pbi-stage" id="pbiStage"></div>
+      </div>
+      <div class="compare-grid mt-1">
+        <div class="card"><h3>Power BI Report</h3><ul class="clean-list"><li>Multi-page, detailed exploration canvas.</li><li>Built from a single dataset with rich cross-filtering.</li><li>Ideal for analysts drilling into trends, slices, and rows.</li></ul></div>
+        <div class="card card-accent"><h3>Power BI Dashboard</h3><ul class="clean-list"><li>Single-page executive canvas of pinned KPI tiles.</li><li>Combines visuals from multiple reports/datasets.</li><li>Ideal for quick monitoring by managers and stakeholders.</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Slide 8: Value-Addition Project Overview -->
+    <section class="slide" data-title="Value-Addition Project">
+      <p class="eyebrow">08 · Value-Addition Project</p>
+      <h2 class="slide-title">Responsive Web Portal for Sam Precise</h2>
+      <p class="slide-sub">Delivered using a structured 5-phase SDLC executed in iterative 2-week Agile sprints.</p>
+      <div class="grid-2">
+        <div class="card"><span class="badge badge-warn">Problem Statement</span><h3>Limited Online Presence</h3><p>Prospective clients struggled to discover training schedules, ICT service categories, and direct contact channels online, causing reliance on walk-ins and word of mouth.</p></div>
+        <div class="card card-accent"><span class="badge">Initiative</span><h3>Modern Responsive Web Portal</h3><p>Designed and built a fast, mobile-first informational portal showcasing Sam Precise services, training tracks, trust highlights, and a validated client inquiry form.</p></div>
+      </div>
+      <div class="card mt-1">
+        <h3>5-Phase SDLC · 2-Week Agile Sprints</h3>
+        <div class="stepper" id="sdlcStepper" role="tablist" aria-label="SDLC phases"></div>
+        <div class="detail-box" id="sdlcDetail"></div>
+      </div>
+    </section>
+
+    <!-- Slide 9: Tech Stack & Responsive Preview -->
+    <section class="slide" data-title="Tech Stack & Preview">
+      <p class="eyebrow">09 · Tech Stack &amp; Responsive Design</p>
+      <h2 class="slide-title">Modern Frontend Stack &amp; Live Preview</h2>
+      <div class="grid-4">
+        <div class="card stack-card"><strong>HTML5</strong><span>Semantic structure, landmarks &amp; accessible forms</span></div>
+        <div class="card stack-card"><strong>CSS3 / Tailwind CSS</strong><span>Fluid grid, utility styling &amp; responsive breakpoints</span></div>
+        <div class="card stack-card"><strong>ES6 JS / React.js</strong><span>Modular UI components &amp; client-side state</span></div>
+        <div class="card stack-card"><strong>Vite</strong><span>Fast dev server &amp; optimized production bundling</span></div>
+      </div>
+      <div class="card mt-1">
+        <div class="flex-between">
+          <h3>Interactive Viewport Preview</h3>
+          <div class="toggle-group" role="tablist" aria-label="Preview viewport width">
+            <button type="button" class="pill active" data-vp="desktop">Desktop</button>
+            <button type="button" class="pill" data-vp="tablet">Tablet</button>
+            <button type="button" class="pill" data-vp="mobile">Mobile</button>
+          </div>
+        </div>
+        <div class="preview-shell">
+          <div class="preview-frame vp-desktop" id="previewFrame">
+            <div class="mini-hero"><strong>Sam Precise Tech</strong><span>IT Support · Networking · Training</span></div>
+            <div class="mini-services"><div>Systems Support</div><div>Network Security</div><div>Data Analytics</div></div>
+            <form class="mini-form" id="demoForm" novalidate>
+              <input type="text" id="cfName" placeholder="Full Name">
+              <input type="email" id="cfEmail" placeholder="Email Address">
+              <input type="text" id="cfMsg" placeholder="Inquiry message">
+              <button type="submit" class="btn-primary btn-sm">Send Inquiry</button>
+              <span class="form-msg" id="cfFeedback" aria-live="polite"></span>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10: Challenges & Growth -->
+    <section class="slide" data-title="Challenges & Growth">
+      <p class="eyebrow">10 · Challenges &amp; Professional Growth</p>
+      <h2 class="slide-title">Real-World Obstacles &amp; Lessons Learned</h2>
+      <p class="slide-sub">Every friction point sharpened technical problem-solving, documentation habits, and workplace readiness.</p>
+      <div class="grid-3">
+        <div class="card"><span class="badge">01 · Workplace</span><h3>Adjustment &amp; Confidentiality</h3><p><strong>Challenge:</strong> Adapting to live client SLAs and sensitive records for banks and law firms.</p><p class="mt-sm"><strong>Resolution:</strong> Followed strict access scoping, backup checks, and supervisor sign-off before changes.</p></div>
+        <div class="card"><span class="badge">02 · Data Quality</span><h3>Messy CSVs &amp; Null Values</h3><p><strong>Challenge:</strong> Inconsistent date formats, blank rows, mixed data types, and duplicate entries.</p><p class="mt-sm"><strong>Resolution:</strong> Built reusable Power Query cleaning steps and exact-match validation checks.</p></div>
+        <div class="card"><span class="badge">03 · Frontend</span><h3>Responsive Overflow Bugs</h3><p><strong>Challenge:</strong> Horizontal overflow and card-stacking collisions between 375px and wide monitors.</p><p class="mt-sm"><strong>Resolution:</strong> Standardized CSS Grid, fluid <code>minmax()</code> tracks, <code>box-sizing</code>, and breakpoint testing.</p></div>
+      </div>
+      <div class="card mt-1">
+        <h3>Key Skills Gained</h3>
+        <div class="tag-row"><span class="tag">Hardware &amp; OS Provisioning</span><span class="tag">Zero Trust Fundamentals</span><span class="tag">Advanced Excel &amp; Pivot Tables</span><span class="tag">Power Query ETL &amp; M</span><span class="tag">Power BI Star Schema</span><span class="tag">Responsive React / Vite UI</span><span class="tag">Client Communication</span><span class="tag">Technical Documentation</span></div>
+      </div>
+    </section>
+
+    <!-- Slide 11: Recommendations -->
+    <section class="slide" data-title="Recommendations">
+      <p class="eyebrow">11 · Recommendations</p>
+      <h2 class="slide-title">Actionable Suggestions for Stakeholders</h2>
+      <p class="slide-sub">Targeted improvements to strengthen future SIWES placements and industry-academia alignment.</p>
+      <div class="grid-3 mt-1">
+        <div class="card"><span class="badge">Academic</span><h3>Federal University Lokoja</h3><ul class="clean-list"><li>Introduce Power BI, React.js, and Tailwind CSS earlier in 200-Level coursework.</li><li>Expand practical lab assessments covering ETL cleaning and responsive layouts.</li><li>Pair lecture theory with short mock industry projects before SIWES deployment.</li></ul></div>
+        <div class="card card-accent"><span class="badge">Regulatory</span><h3>Industrial Training Fund (ITF)</h3><ul class="clean-list"><li>Deploy a digitized SIWES logbook portal for weekly entries and timestamped uploads.</li><li>Enable online supervisor endorsement to reduce paper loss and verification delays.</li><li>Provide real-time tracking dashboards for coordinators and students.</li></ul></div>
+        <div class="card"><span class="badge">Industry</span><h3>Sam Precise Tech Institute</h3><ul class="clean-list"><li>Launch and maintain the responsive web portal to grow regional client reach.</li><li>Assign structured software engineering and Git tasks alongside IT support duties.</li><li>Standardize onboarding checklists and sanitized datasets for incoming interns.</li></ul></div>
+      </div>
+    </section>
+
+    <!-- Slide 12: Conclusion & Q&A -->
+    <section class="slide" data-title="Conclusion & Q&A">
+      <div class="closer-card">
+        <p class="eyebrow">12 · Conclusion</p>
+        <h2 class="hero-title">From Theory to <span>Production Practice</span></h2>
+        <p class="closer-lead">My six-month placement at Sam Precise bridged Computer Science theory directly with real-world systems administration, Zero Trust networking, Excel/Power BI analytics, and responsive frontend engineering.</p>
+        <div class="closer-divider"></div>
+        <p class="closer-name">Balogun Tomiwa Mathias · <span>SCI23CSC040</span></p>
+        <p class="muted">Department of Computer Science, Faculty of Computing · Federal University Lokoja</p>
+        <p class="qa-banner">Questions &amp; Comments Welcome.</p>
+        <div class="hero-actions center">
+          <button type="button" class="btn-primary" id="btnRestart">Back to Title</button>
+          <button type="button" class="btn-ghost" id="btnOpenGridEnd">Slide Overview</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom slide navigation bar -->
+  <footer class="bottombar">
+    <button type="button" class="nav-btn" id="btnPrev" aria-label="Previous slide"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg><span>Prev</span></button>
+    <div class="slide-title-pill" id="slideTitlePill">Title Slide</div>
+    <button type="button" class="nav-btn" id="btnNext" aria-label="Next slide"><span>Next</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+  </footer>
+
+  <!-- Collapsible Speaker Notes drawer (N) -->
+  <aside class="notes-drawer" id="notesDrawer" aria-label="Speaker notes" hidden>
+    <div class="notes-head"><strong id="notesTitle">Speaker Notes</strong><button type="button" class="icon-btn" id="btnCloseNotes" aria-label="Close speaker notes"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+    <p id="notesBody"></p>
+  </aside>
+
+  <!-- Slide Overview jump menu modal (G) -->
+  <div class="overview-backdrop" id="overviewModal" hidden role="dialog" aria-modal="true" aria-label="Slide overview">
+    <div class="overview-panel">
+      <div class="flex-between"><strong>Jump to Slide</strong><button type="button" class="icon-btn" id="btnCloseOverview" aria-label="Close slide overview">✕</button></div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
